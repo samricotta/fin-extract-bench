@@ -1,0 +1,1 @@
+Does injection resistance survive quantisation? Tested on structured extraction from invoices and remittance emails, comparing fp8 against two independent fp4 providers serving the same model.
