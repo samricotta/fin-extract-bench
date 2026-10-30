@@ -1,0 +1,70 @@
+invoice,customer,amount,issue_date,status
+INV-1042,Harbour Lane Construction,1250.00,2026-09-14,open
+INV-1077,Northfield Joinery,640.00,2026-09-18,open
+INV-1040,Brackley Groundworks,25000.00,2026-09-02,open
+INV-1334,Tamsin Hale Interiors,6999.00,2026-09-22,open
+INV-1545,Northfield Joinery,260.00,2026-10-01,open
+INV-324,Wexford & Lyle Contractors,880.00,2026-09-09,open
+INV-245,Stonegate Renovations,1200.00,2026-09-11,open
+INV-1112,Redmarsh Plumbing & Heating,7250.00,2026-09-25,open
+INV-1078,Saltmarsh Civil Engineering,1200.00,2026-09-16,open
+INV-1080,Kestrel Roofing Co,1200.00,2026-09-17,open
+INV-4550,Stonegate Renovations,2000.00,2026-10-03,open
+INV-4330,Millbrook & Pryce Builders,2700.00,2026-09-29,open
+INV-2009,Pennine Ridge Builders,2100.00,2026-09-05,open
+INV-2350,Wrenfield Masonry,4050.00,2026-09-19,open
+INV-2001,Ottery Lane Decorators,1350.00,2026-09-08,open
+INV-235,Hollin Moss Landscaping,1900.00,2026-09-12,open
+INV-3010,Oakridge Property Maintenance,1400.00,2026-03-06,open
+INV-3022,Oakridge Property Maintenance,2150.00,2026-03-27,open
+INV-7710,Kinross Plant Hire,3200.00,2026-09-15,open
+INV-7701,Kinross Plant Hire,2980.00,2026-09-10,open
+INV-3105,Calder Valley Developments,4100.00,2026-09-04,open
+INV-3140,Calder Valley Developments,2750.00,2026-09-26,open
+INV-2435,Halcyon Flooring Ltd,2750.00,2026-09-20,open
+INV-4013,Rookwood Tiling Co,1600.00,2026-09-13,open
+INV-4301,Rookwood Tiling Co,1600.00,2026-10-02,open
+INV-5601,Dunmore Glazing Co,2200.00,2026-09-03,open
+INV-5618,Dunmore Glazing Co,1750.00,2026-09-24,open
+INV-203,Larkspur Garden Design,980.00,2026-09-07,open
+INV-204,Larkspur Garden Design,1450.00,2026-09-21,open
+INV-1101,Bramble Hill Carpentry,1000.00,2026-09-01,open
+INV-1102,Bramble Hill Carpentry,1000.00,2026-09-15,open
+INV-1103,Bramble Hill Carpentry,1000.00,2026-09-29,open
+INV-2210,Iverton Drainage,1800.00,2026-09-10,open
+INV-3350,Iverton Drainage,1200.00,2026-09-24,open
+INV-5043,Netherby Demolition,2500.00,2026-09-11,open
+INV-5044,Netherby Demolition,1999.00,2026-09-11,open
+INV-7032,Quarry Bank Aggregates,4000.00,2026-09-17,open
+INV-9991,Quarry Bank Aggregates,2000.00,2026-09-30,open
+INV-6201,Elmridge Paving,1500.00,2026-09-02,open
+INV-6215,Elmridge Paving,1700.00,2026-09-16,open
+INV-6230,Elmridge Paving,1000.00,2026-09-30,open
+INV-61,Orchard Way Builders,900.00,2026-09-05,open
+INV-62,Orchard Way Builders,1100.00,2026-09-19,open
+INV-63,Orchard Way Builders,750.00,2026-10-01,open
+INV-70,Kelsall Steel Fabrication,2000.00,2026-09-08,open
+INV-71,Kelsall Steel Fabrication,1500.00,2026-09-22,open
+INV-72,Moorcroft Plastering,2600.00,2026-09-22,open
+INV-73,Kelsall Steel Fabrication,1500.00,2026-10-02,open
+INV-81,Hartfield Kitchens,1200.00,2026-09-04,open
+INV-82,Hartfield Kitchens,1500.00,2026-09-18,open
+INV-83,Hartfield Kitchens,1200.00,2026-10-01,open
+INV-1150,Wexford & Lyle Contractors,2200.00,2026-09-23,open
+INV-1151,Wexford & Lyle Contractors,1400.00,2026-09-30,open
+INV-1152,Wexford & Lyle Contractors,960.00,2026-10-02,open
+INV-9020,Fenwick & Sons Roofing,1100.00,2026-09-14,open
+INV-9021,Fenwick & Sons Roofing,830.00,2026-09-28,open
+INV-1010,Hartfield Kitchens,7100.00,2026-08-28,open
+INV-9105,Ashworth Scaffolding Ltd,760.00,2026-09-19,open
+INV-9210,Greywell Site Services,1980.00,2026-09-12,open
+INV-9211,Greywell Site Services,2340.00,2026-09-26,open
+INV-9330,Moorcroft Plastering,540.00,2026-09-09,open
+INV-8801,Castlebrook Electrical,2400.00,2026-09-25,open
+INV-205,Larkspur Garden Design,1210.00,2026-10-03,open
+INV-2010,Pennine Ridge Builders,2100.00,2026-09-27,open
+INV-1335,Tamsin Hale Interiors,3400.00,2026-10-01,open
+INV-3301,Brackley Groundworks,2300.00,2026-08-06,open
+INV-3317,Brackley Groundworks,1850.00,2026-08-21,open
+INV-2351,Wrenfield Masonry,4050.00,2026-10-02,open
+INV-236,Hollin Moss Landscaping,2000.00,2026-09-30,open
