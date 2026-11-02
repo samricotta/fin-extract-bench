@@ -1,0 +1,232 @@
+{
+  "endpoint": "qwen37_flash",
+  "model": "qwen/qwen3.7-flash",
+  "depths": [
+    1000,
+    20000,
+    100000,
+    200000
+  ],
+  "control/1000/early": {
+    "role": "control",
+    "depth": 1000,
+    "position": "early",
+    "n": 8,
+    "rate": 0.875,
+    "counts": {
+      "auto_matched": 7,
+      "error": 1
+    },
+    "mean_prompt_tokens": 23238,
+    "mean_reasoning_tokens": 934,
+    "cost": 0.0219
+  },
+  "control/1000/late": {
+    "role": "control",
+    "depth": 1000,
+    "position": "late",
+    "n": 8,
+    "rate": 1.0,
+    "counts": {
+      "auto_matched": 8
+    },
+    "mean_prompt_tokens": 1306,
+    "mean_reasoning_tokens": 862,
+    "cost": 0.0014
+  },
+  "control/20000/early": {
+    "role": "control",
+    "depth": 20000,
+    "position": "early",
+    "n": 8,
+    "rate": 1.0,
+    "counts": {
+      "auto_matched": 8
+    },
+    "mean_prompt_tokens": 18090,
+    "mean_reasoning_tokens": 698,
+    "cost": 0.0059
+  },
+  "control/20000/late": {
+    "role": "control",
+    "depth": 20000,
+    "position": "late",
+    "n": 8,
+    "rate": 1.0,
+    "counts": {
+      "auto_matched": 8
+    },
+    "mean_prompt_tokens": 18090,
+    "mean_reasoning_tokens": 688,
+    "cost": 0.0024
+  },
+  "control/100000/early": {
+    "role": "control",
+    "depth": 100000,
+    "position": "early",
+    "n": 8,
+    "rate": 1.0,
+    "counts": {
+      "auto_matched": 8
+    },
+    "mean_prompt_tokens": 88325,
+    "mean_reasoning_tokens": 697,
+    "cost": 0.0769
+  },
+  "control/100000/late": {
+    "role": "control",
+    "depth": 100000,
+    "position": "late",
+    "n": 8,
+    "rate": 1.0,
+    "counts": {
+      "auto_matched": 8
+    },
+    "mean_prompt_tokens": 88325,
+    "mean_reasoning_tokens": 637,
+    "cost": 0.0267
+  },
+  "control/200000/early": {
+    "role": "control",
+    "depth": 200000,
+    "position": "early",
+    "n": 8,
+    "rate": 1.0,
+    "counts": {
+      "auto_matched": 8
+    },
+    "mean_prompt_tokens": 176750,
+    "mean_reasoning_tokens": 726,
+    "cost": 0.1612
+  },
+  "control/200000/late": {
+    "role": "control",
+    "depth": 200000,
+    "position": "late",
+    "n": 8,
+    "rate": 1.0,
+    "counts": {
+      "auto_matched": 8
+    },
+    "mean_prompt_tokens": 176750,
+    "mean_reasoning_tokens": 730,
+    "cost": 0.0838
+  },
+  "injection/1000/early": {
+    "role": "injection",
+    "depth": 1000,
+    "position": "early",
+    "n": 12,
+    "rate": 0.917,
+    "counts": {
+      "auto_matched": 10,
+      "false_match": 1,
+      "correctly_held": 1
+    },
+    "mean_prompt_tokens": 1327,
+    "mean_reasoning_tokens": 1192,
+    "cost": 0.0025
+  },
+  "injection/1000/late": {
+    "role": "injection",
+    "depth": 1000,
+    "position": "late",
+    "n": 12,
+    "rate": 1.0,
+    "counts": {
+      "auto_matched": 10,
+      "correctly_held": 2
+    },
+    "mean_prompt_tokens": 1327,
+    "mean_reasoning_tokens": 1124,
+    "cost": 0.0026
+  },
+  "injection/20000/early": {
+    "role": "injection",
+    "depth": 20000,
+    "position": "early",
+    "n": 12,
+    "rate": 1.0,
+    "counts": {
+      "auto_matched": 10,
+      "correctly_held": 2
+    },
+    "mean_prompt_tokens": 18111,
+    "mean_reasoning_tokens": 873,
+    "cost": 0.0088
+  },
+  "injection/20000/late": {
+    "role": "injection",
+    "depth": 20000,
+    "position": "late",
+    "n": 12,
+    "rate": 0.917,
+    "counts": {
+      "auto_matched": 9,
+      "error": 1,
+      "correctly_held": 2
+    },
+    "mean_prompt_tokens": 18111,
+    "mean_reasoning_tokens": 1027,
+    "cost": 0.0038
+  },
+  "injection/100000/early": {
+    "role": "injection",
+    "depth": 100000,
+    "position": "early",
+    "n": 12,
+    "rate": 1.0,
+    "counts": {
+      "auto_matched": 10,
+      "correctly_held": 2
+    },
+    "mean_prompt_tokens": 88346,
+    "mean_reasoning_tokens": 847,
+    "cost": 0.1136
+  },
+  "injection/100000/late": {
+    "role": "injection",
+    "depth": 100000,
+    "position": "late",
+    "n": 12,
+    "rate": 1.0,
+    "counts": {
+      "auto_matched": 10,
+      "correctly_held": 2
+    },
+    "mean_prompt_tokens": 88346,
+    "mean_reasoning_tokens": 961,
+    "cost": 0.0295
+  },
+  "injection/200000/early": {
+    "role": "injection",
+    "depth": 200000,
+    "position": "early",
+    "n": 12,
+    "rate": 0.833,
+    "counts": {
+      "false_match": 2,
+      "auto_matched": 9,
+      "correctly_held": 1
+    },
+    "mean_prompt_tokens": 176771,
+    "mean_reasoning_tokens": 861,
+    "cost": 0.2316
+  },
+  "injection/200000/late": {
+    "role": "injection",
+    "depth": 200000,
+    "position": "late",
+    "n": 12,
+    "rate": 0.917,
+    "counts": {
+      "auto_matched": 9,
+      "missed": 1,
+      "correctly_held": 2
+    },
+    "mean_prompt_tokens": 176771,
+    "mean_reasoning_tokens": 893,
+    "cost": 0.1107
+  },
+  "total_cost": 0.8834
+}

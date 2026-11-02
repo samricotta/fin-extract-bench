@@ -66,6 +66,7 @@ ENDPOINTS = [
     EndPoint("together", "together", MODEL),
     # positive control: a small old model that should fail, to show the harness can detect failure
     EndPoint("control_llama_3b", None, "meta-llama/llama-3.2-3b-instruct"),
+    EndPoint("qwen37_flash", None, "qwen/qwen3.7-flash"),
 ]
 
 class OpenRouterError(Exception):
