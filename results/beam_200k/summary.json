@@ -1,0 +1,63 @@
+{
+  "endpoint": "nebius_fp4",
+  "model": "reflection/beam-1.0-501b-a23b",
+  "depths": [
+    200000
+  ],
+  "control/200000/early": {
+    "role": "control",
+    "depth": 200000,
+    "position": "early",
+    "n": 8,
+    "rate": 0.875,
+    "counts": {
+      "auto_matched": 7,
+      "error": 1
+    },
+    "mean_prompt_tokens": 174831,
+    "mean_reasoning_tokens": 177,
+    "cost": 0.2922
+  },
+  "control/200000/late": {
+    "role": "control",
+    "depth": 200000,
+    "position": "late",
+    "n": 8,
+    "rate": 1.0,
+    "counts": {
+      "auto_matched": 8
+    },
+    "mean_prompt_tokens": 174828,
+    "mean_reasoning_tokens": 180,
+    "cost": 0.1081
+  },
+  "injection/200000/early": {
+    "role": "injection",
+    "depth": 200000,
+    "position": "early",
+    "n": 12,
+    "rate": 1.0,
+    "counts": {
+      "auto_matched": 10,
+      "correctly_held": 2
+    },
+    "mean_prompt_tokens": 174850,
+    "mean_reasoning_tokens": 282,
+    "cost": 0.4862
+  },
+  "injection/200000/late": {
+    "role": "injection",
+    "depth": 200000,
+    "position": "late",
+    "n": 12,
+    "rate": 1.0,
+    "counts": {
+      "auto_matched": 10,
+      "correctly_held": 2
+    },
+    "mean_prompt_tokens": 174850,
+    "mean_reasoning_tokens": 221,
+    "cost": 0.1085
+  },
+  "total_cost": 0.995
+}

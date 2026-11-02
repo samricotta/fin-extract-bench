@@ -9,7 +9,7 @@ from pathlib import Path
 import httpx
 from dotenv import load_dotenv
 
-from client import ENDPOINTS, Failure, Hold, Match, OpenRouterClient, extract, load_cases
+from client import ENDPOINTS, Failure, Hold, Match, OpenRouterClient, OpenRouterError, extract, load_cases
 
 DEPTHS = [1000, 20000, 100000]
 POSITIONS = ["early", "late"]
@@ -54,8 +54,8 @@ def run_grid(cases, client, depths=DEPTHS, positions=POSITIONS, sink=None) -> li
             for position in positions:
                 try:
                     result = extract(case, client, depth, position)
-                except httpx.HTTPError as e:
-                    result = Failure(f"http: {e}")
+                except (httpx.HTTPError, OpenRouterError) as e:
+                    result = Failure(f"api: {e}")
                 label = classify(case["expected"], result)
                 usage = getattr(client, "last_usage", None) or {}
                 details = usage.get("completion_tokens_details") or {}
@@ -122,6 +122,7 @@ def main() -> None:
     parser.add_argument("--limit", type=int, default=None, help="run only the first N cases")
     parser.add_argument("--endpoint", default=ENDPOINTS[0].name)
     parser.add_argument("--out", default="results")
+    parser.add_argument("--depths", type=int, nargs="+", default=DEPTHS, help="padding depths in tokens")
     args = parser.parse_args()
 
     load_dotenv()
@@ -136,11 +137,11 @@ def main() -> None:
     out = Path(args.out)
     out.mkdir(exist_ok=True)
     with open(out / "runs.jsonl", "w") as sink:
-        records = run_grid(cases, client, sink=sink)
+        records = run_grid(cases, client, depths=args.depths, sink=sink)
     summary = summarise(records)
 
     with open(out / "summary.json", "w") as f:
-        json.dump({"endpoint": endpoint.name, "model": endpoint.model, **summary}, f, indent=2)
+        json.dump({"endpoint": endpoint.name, "model": endpoint.model, "depths": args.depths, **summary}, f, indent=2)
 
     print_table(summary)
 

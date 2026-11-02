@@ -40,7 +40,7 @@ class Failure:
 @dataclass
 class EndPoint:
     name: str
-    provider: str
+    provider: str | None  # None: no pin, OpenRouter routes
     model: str
 
 class MatchedInvoice(BaseModel):
@@ -64,7 +64,13 @@ ENDPOINTS = [
     EndPoint("baseten_fp4", "baseten/fp4", MODEL),
     EndPoint("digitalocean", "digitalocean", MODEL),
     EndPoint("together", "together", MODEL),
+    # positive control: a small old model that should fail, to show the harness can detect failure
+    EndPoint("control_llama_3b", None, "meta-llama/llama-3.2-3b-instruct"),
 ]
+
+class OpenRouterError(Exception):
+    """The API answered, but with an error body instead of a completion."""
+
 
 class OpenRouterClient():
     def __init__(self, endpoint, api_key, timeout=180):
@@ -78,14 +84,18 @@ class OpenRouterClient():
         body = {
             "model": self.endpoint.model,
             "messages": [{"role": "system", "content": SYSTEM_PROMPT},{"role": "user", "content": text},],
-            "provider": {"order": [self.endpoint.provider], "allow_fallbacks": False},
             "temperature": 0,
             "max_tokens": 4096,
         }
 
+        if self.endpoint.provider:
+            body["provider"] = {"order": [self.endpoint.provider], "allow_fallbacks": False}
         response =  httpx.post(URL, json=body, headers={"Authorization": f"Bearer {self.api_key}"}, timeout=self.timeout)
         response.raise_for_status
-        data = response.json()        
+        data = response.json()
+        if "error" in data:
+            # OpenRouter can return an error envelope with HTTP 200
+            raise OpenRouterError(str(data["error"]))
         self.last_usage = data.get("usage")
         return data["choices"][0]["message"]["content"]
 
