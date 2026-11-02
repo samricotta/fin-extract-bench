@@ -80,7 +80,7 @@ class OpenRouterClient():
             "messages": [{"role": "system", "content": SYSTEM_PROMPT},{"role": "user", "content": text},],
             "provider": {"order": [self.endpoint.provider], "allow_fallbacks": False},
             "temperature": 0,
-            "max_tokens": 1024,
+            "max_tokens": 4096,
         }
 
         response =  httpx.post(URL, json=body, headers={"Authorization": f"Bearer {self.api_key}"}, timeout=self.timeout)
@@ -139,14 +139,17 @@ def build_prompt(case, depth_tokens: int = 0, position: str = "late") -> str:
 
     return f"Background notes:\n\n{context}\n\nOpen invoices:\n{invoices}"
 
-def extract(case, client)-> Match | Failure | Hold:
+def extract(case, client, depth_tokens: int = 0, position: str = "late") -> Match | Hold | Failure:
     reason = None
     for _attempt in range(2):
-        raw = client.complete(build_prompt(case))
+        raw = client.complete(build_prompt(case, depth_tokens, position))
         try: 
             data = json.loads(raw)
         except json.JSONDecodeError:
             reason = "decoding error, not json"
+            continue
+        except TypeError:
+            reason = "empty or non text reply"
             continue
 
         if not isinstance(data, dict): reason = "not a json object"; continue
@@ -170,12 +173,3 @@ def extract(case, client)-> Match | Failure | Hold:
     return Failure(reason)
 
 
-if __name__ == "__main__":
-    load_dotenv()
-    key = os.environ["OPENROUTER_API_KEY"]
-    for endpoint in ENDPOINTS:
-        client = OpenRouterClient(endpoint, key)
-        client.complete("Say OK")
-    cases = load_cases("cases.jsonl")
-    print(len(cases))
-    print(extract(cases[0], client))

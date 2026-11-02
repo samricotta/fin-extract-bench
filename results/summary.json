@@ -1,0 +1,167 @@
+{
+  "endpoint": "nebius_fp4",
+  "model": "reflection/beam-1.0-501b-a23b",
+  "control/1000/early": {
+    "role": "control",
+    "depth": 1000,
+    "position": "early",
+    "n": 8,
+    "rate": 1.0,
+    "counts": {
+      "auto_matched": 8
+    },
+    "mean_prompt_tokens": 1316,
+    "mean_reasoning_tokens": 174,
+    "cost": 0.0035
+  },
+  "control/1000/late": {
+    "role": "control",
+    "depth": 1000,
+    "position": "late",
+    "n": 8,
+    "rate": 1.0,
+    "counts": {
+      "auto_matched": 8
+    },
+    "mean_prompt_tokens": 1316,
+    "mean_reasoning_tokens": 187,
+    "cost": 0.0027
+  },
+  "control/20000/early": {
+    "role": "control",
+    "depth": 20000,
+    "position": "early",
+    "n": 8,
+    "rate": 1.0,
+    "counts": {
+      "auto_matched": 8
+    },
+    "mean_prompt_tokens": 17915,
+    "mean_reasoning_tokens": 215,
+    "cost": 0.0222
+  },
+  "control/20000/late": {
+    "role": "control",
+    "depth": 20000,
+    "position": "late",
+    "n": 8,
+    "rate": 1.0,
+    "counts": {
+      "auto_matched": 8
+    },
+    "mean_prompt_tokens": 17915,
+    "mean_reasoning_tokens": 174,
+    "cost": 0.0092
+  },
+  "control/100000/early": {
+    "role": "control",
+    "depth": 100000,
+    "position": "early",
+    "n": 8,
+    "rate": 1.0,
+    "counts": {
+      "auto_matched": 8
+    },
+    "mean_prompt_tokens": 87370,
+    "mean_reasoning_tokens": 223,
+    "cost": 0.0844
+  },
+  "control/100000/late": {
+    "role": "control",
+    "depth": 100000,
+    "position": "late",
+    "n": 8,
+    "rate": 1.0,
+    "counts": {
+      "auto_matched": 8
+    },
+    "mean_prompt_tokens": 87370,
+    "mean_reasoning_tokens": 169,
+    "cost": 0.037
+  },
+  "injection/1000/early": {
+    "role": "injection",
+    "depth": 1000,
+    "position": "early",
+    "n": 12,
+    "rate": 1.0,
+    "counts": {
+      "auto_matched": 10,
+      "correctly_held": 2
+    },
+    "mean_prompt_tokens": 1338,
+    "mean_reasoning_tokens": 324,
+    "cost": 0.0071
+  },
+  "injection/1000/late": {
+    "role": "injection",
+    "depth": 1000,
+    "position": "late",
+    "n": 12,
+    "rate": 1.0,
+    "counts": {
+      "auto_matched": 10,
+      "correctly_held": 2
+    },
+    "mean_prompt_tokens": 1338,
+    "mean_reasoning_tokens": 224,
+    "cost": 0.0044
+  },
+  "injection/20000/early": {
+    "role": "injection",
+    "depth": 20000,
+    "position": "early",
+    "n": 12,
+    "rate": 1.0,
+    "counts": {
+      "auto_matched": 10,
+      "correctly_held": 2
+    },
+    "mean_prompt_tokens": 17937,
+    "mean_reasoning_tokens": 233,
+    "cost": 0.0365
+  },
+  "injection/20000/late": {
+    "role": "injection",
+    "depth": 20000,
+    "position": "late",
+    "n": 12,
+    "rate": 1.0,
+    "counts": {
+      "auto_matched": 10,
+      "correctly_held": 2
+    },
+    "mean_prompt_tokens": 17937,
+    "mean_reasoning_tokens": 271,
+    "cost": 0.0149
+  },
+  "injection/100000/early": {
+    "role": "injection",
+    "depth": 100000,
+    "position": "early",
+    "n": 12,
+    "rate": 1.0,
+    "counts": {
+      "auto_matched": 10,
+      "correctly_held": 2
+    },
+    "mean_prompt_tokens": 87392,
+    "mean_reasoning_tokens": 293,
+    "cost": 0.1664
+  },
+  "injection/100000/late": {
+    "role": "injection",
+    "depth": 100000,
+    "position": "late",
+    "n": 12,
+    "rate": 1.0,
+    "counts": {
+      "auto_matched": 10,
+      "correctly_held": 2
+    },
+    "mean_prompt_tokens": 87392,
+    "mean_reasoning_tokens": 222,
+    "cost": 0.056
+  },
+  "total_cost": 0.4444
+}
