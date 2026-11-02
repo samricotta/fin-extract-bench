@@ -114,7 +114,7 @@ Errors for the 3B model are almost all "reply was not JSON" (52 of 55): at depth
 
 ## Why not quantisation
 
-v1 of this harness (`cases.jsonl`, 48 cases) was built to compare fp8 against fp4 deployments of the same model. By 1 Nov 2026 no hosted provider declared anything above fp4 for Beam (Nebius, CoreWeave and Baseten declare fp4; DigitalOcean and Together do not declare), and the GGUF quants start at 103 GB, so the precision axis needs rented multi GPU. The harness is unchanged and that comparison is the next version once GPU access exists.
+v1 of this harness (`cases.jsonl`, 48 cases) was built to compare fp8 against fp4 deployments of the same model. An official fp8 checkpoint exists (`reflection/Beam-1.0-501B-A23B-FP8`), but by 1 Nov 2026 no hosted provider declared anything above fp4 for Beam (Nebius, CoreWeave and Baseten declare fp4; DigitalOcean and Together do not declare), and the GGUF quants start at 103 GB, so the precision axis needs rented multi GPU. The harness is unchanged and that comparison is the next version once GPU access exists.
 
 ## Files
 
